@@ -1,0 +1,106 @@
+{
+  "notebook_id": "26dd754b-fa7d-4324-a6c4-aefadf692c8e",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=dsWgTjEMyUo",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=kEGrbPnWbrk",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Lx4fbidGxIk",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3c7VcpQmHVo",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lANYOkrArEw",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rcn6m8iMjNM",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0d8-hpeLOSQ",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=g-G3UziAAmM",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oXLxGpl9ABo",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=__qgeKSL7e4",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JC8xjypU9-0",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-v4GILu9dLw",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-pzBZ7vPL_M",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7sWhoHR2hac",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3FZ8_aZDT24",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PxHZvk4Nvck",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5u5pzVN-u2U",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zgD00Gi3NOA",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6_Dyj9K7UK8",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=o8PAmichypk",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8E5yvmiyC3c",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HQyw26-J3H4",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nUoqt6UvQ18",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Brq-L4E_7IU",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EIayLV3VKe4",
+      "status": "success"
+    }
+  ],
+  "analysis": "Here is the analysis of the DILR (Data Interpretation & Logical Reasoning) section for the CAT exam, organized by the most frequently mentioned insights across all the provided sources. \n\n### 1) Most Important DILR Topic Types (Ranked by Frequency)\nBased on recent CAT trends and expert consensus, standalone topics are rare; CAT now tests hybrid sets. Here are the most important topics ranked by their frequency and weightage:\n1.  **Caselets & Quant-Based Puzzles**: These are the most frequently tested sets in recent years (e.g., 18 sets from 2017-2024 were Caselets). They heavily combine mathematical concepts (like averages, percentages, and maximizing/minimizing small numbers) with logical constraints [1-5].\n2.  **Arrangements & Distributions**: These form the foundational building blocks of DILR. They include linear arrangements, circular arrangements, and matrix-based distributions [5-8]. \n3.  **Games & Tournaments**: A highly consistent and advanced topic that requires tracking scores, wins/losses, and round-by-round progressions [5, 9-11].\n4.  **Calculative DI (Charts & Graphs)**: Includes bar graphs, pie charts, scatter plots, and tables. These are generally easier, and spotting a pure data-calculation set in the exam can be a quick scoring opportunity [1, 12-14].\n5.  **Venn Diagrams, Scheduling, and Routes & Networks**: These advanced topics frequently appear as complex, multi-constraint sets (e.g., 3D grids, tracking paths between stations, or overlapping data groups) [9, 11, 15, 16].\n\n### 2) Best Strategies for Set Selection and Time Management\n1.  **The \"Scanning\" Phase (First 2-10 Minutes)**: Never attempt sets in the order they appear. Spend the first few minutes scanning all 4-5 sets to identify the topic, length, and difficulty. Rank them in a priority order and start with the easiest (Green Flags) while completely rejecting the hardest (Red Flags) [7, 17-21].\n2.  **Target 2 to 2.5 Sets for 99%ile**: You do not need to solve the whole paper. Solving just 2 sets accurately (around 30 marks) guarantees a 99+ percentile. Keeping this low target prevents panic if you get stuck [22-26].\n3.  **Strict Time Limits per Set**: Allocate about 15 minutes per set. If you are stuck after 5-8 minutes with no clear path forward, leave it and move to the next one to avoid wasting your entire 40 minutes [18, 27-30].\n4.  **Mental Checkout from VARC**: Since there is no break between sections, mentally check out of the VARC section 3-4 minutes before it ends to avoid an \"adrenaline crash\" and start DILR with a calm, composed mind [31-34].\n5.  **Educated Guessing for TITA Questions**: Never leave TITA (Type In The Answer) questions blank as they have no negative marking. Spend 10-15 seconds making logical, educated guesses (e.g., guessing a round number between 1-6 in a 6-round tournament) [35-38].\n\n### 3) Step-by-Step Preparation Approach (Beginner to Advanced)\n*   **Phase 1: Foundation & Brain Training (Months 1-3)**\n    *   **Develop a Logical Bent of Mind**: Start by solving non-CAT puzzles like Sudoku, Kakuro, Futoshiki, Minesweeper, and playing Chess to develop logical thinking and pattern recognition [39-44].\n    *   **Untimed Practice**: Attempt 1 to 4 sets daily. Do not set a timer. Spend 45 to 60 minutes struggling with a single set to build your core problem-solving stamina [45-50].\n    *   **Build a Journal/Error Log**: Maintain a diary to note down new logics, specific table formats, and unique constraints you learn from every set [46, 51-53].\n*   **Phase 2: Intermediate Practice (Months 4-8)**\n    *   **Transition to Timed Solving**: Once your fundamentals are clear, introduce a timer. Aim to bring your solving time down to 12-15 minutes per set [30, 54, 55].\n    *   **Tackle Advanced Topics**: Move on to mixed topics like Games & Tournaments, Venn Diagrams, and Routes & Networks [10, 56]. Start giving topic tests and sectionals [57, 58].\n*   **Phase 3: Advanced Mocks & Analysis (Last 3 Months)**\n    *   **Rigorous Mock Analysis**: Take full-length mocks and spend 1.5 to 3 hours just analyzing the DILR section. Solve the sets you missed without the timer, and learn alternate, faster methods for the ones you got right [59-61].\n\n### 4) Common Mistakes Students Make in DILR\n1.  **Looking at Solutions Too Quickly**: Giving up after 10-15 minutes and reading the solution completely halts cognitive development. You must struggle with a set to build logic [45, 46, 48, 62, 63].\n2.  **Aiming for Perfection (Solving Everything)**: Treating DILR as a section where you must solve all 20-22 questions. Putting your ego into a difficult set and wasting 20+ minutes on it is the biggest trap [22, 64, 65].\n3.  **Ignoring Basic Math and Number Fluency**: DILR frequently tests your ability to intuitively add small single-digit numbers, calculate averages, and distribute values based on max/min constraints. Weakness in fundamental quant directly hurts DILR [66-69].\n4.  **Skipping Crucial Constraints**: Reading too fast and missing a single hidden constraint (e.g., \"consecutive seats\" or \"distinct numbers\") will cause you to create multiple wrong cases and ultimately fail the set [70-75].\n\n### 5) Recommended Resources and Practice Material\n1.  **Past Year Questions (PYQs)**: This is unanimously the most highly recommended resource. Treat all CAT papers from 2017 to 2024 as the gold standard for practice [76-80].\n2.  **Free YouTube Playlists**: The most recommended free resources for building concepts are playlists by Elites Grid (highly recommended for DILR), Rodha, Cracku, MBA Pathshala, Aptitude Jab, and iQuanta [81-84].\n3.  **Mock Test Series**: To get exposed to new, unpredictable sets, purchase high-quality mock series. IMS, TIME, Career Launcher (CL), and Cracku are heavily endorsed [59, 83, 85].\n4.  **Books**: For foundational practice, *Arun Sharma's* Logical Reasoning book or the *Oswaal 25 Years Solved Papers* are recommended for categorized, chapter-wise practice [86-90]."
+}

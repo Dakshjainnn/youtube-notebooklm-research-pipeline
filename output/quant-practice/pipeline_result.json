@@ -1,0 +1,107 @@
+{
+  "notebook_id": "5e435fb1-2118-4560-a1c3-75edc553e747",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=W_tFtGOeHQM",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Lx4fbidGxIk",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ZQNQ64QrbyQ",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tBbq_JAcOJc",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lANYOkrArEw",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=T8Bkbz-e6tA",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Vg7RKqsM27U",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UaApZiSaN5w",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oXLxGpl9ABo",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7VY29XiO8zA",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9t1RF25m_P0",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tP4bU-oTbQM",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=keRHF-wCQFI",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mBAWsjm_cRQ",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=J8fGMDD9MOM",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7sWhoHR2hac",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VTZzST1Cfi0",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eMQQuLgOgO8",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OGo4oc7K4JA",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aQv7prDlx34",
+      "status": "failed",
+      "error": "API returned no data for URL: https://www.youtube.com/watch?v=aQv7prDlx34"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uMY-NPEgep8",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aeJx0A-I_Js",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3f5keuV9xyk",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Aw8X6n2XTA4",
+      "status": "success"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vKxoL9iagpM",
+      "status": "success"
+    }
+  ],
+  "analysis": "The analysis of the provided sources identifies a comprehensive roadmap for CAT Quantitative Aptitude preparation, focusing on topic prioritization, strategic solving, and structured planning.\n\n### 1) Most Important Quant Topics (Ranked by Weightage)\nThe Quant section generally consists of 22 questions, which are distributed across five primary modules [1-3]. Based on the sources, they are ranked by frequency and weightage as follows:\n\n*   **Arithmetic (Rank 1):** The most dominant section, consistently yielding **8 to 9 questions** [4-7]. It is considered the \"foundation of everything\" and includes topics like Percentages, Ratios, Profit & Loss, Simple and Compound Interest, Time & Work, and Time-Speed-Distance [8-11].\n*   **Algebra (Rank 2):** The second most important module with **6 to 7 questions** [3, 5, 6, 12]. Key areas include Linear and Quadratic Equations, Inequalities, Modulus, Functions, and Logarithms [9, 13, 14].\n*   **Geometry & Mensuration (Rank 3):** Accounts for **3 to 4 questions** [5, 6, 12]. It focuses on triangles, circles, polygons, and coordinate geometry [9, 15, 16].\n*   **Number System (Rank 4):** Typically provides **1 to 2 questions** [6, 12, 17]. Important concepts include Factors, Multiples, and Remainder Theorem [18-20].\n*   **Modern Math (Rank 5):** Usually contributes **1 to 2 questions** [6, 12, 17]. This covers Permutations & Combinations (P&C), Probability, and Sequences & Series [9, 21, 22].\n\n### 2) Best Study Strategies and Hacks\nThe sources emphasize a shift from pure mathematics to \"aptitude-based solving\" using specific techniques:\n\n*   **Foundation-First Approach:** Master **Percentages and Ratios** initially, as these are the \"roots\" of almost all Arithmetic and Algebra problems [10, 11, 23, 24].\n*   **The Formula Book:** Maintain a dedicated notebook to record important formulas, specific question types, and unique tricks to be revised every weekend [25-28].\n*   **Smart Solving Hacks:** \n    *   **Scaling Factor (k):** Use for Compound Interest to simplify multi-year growth equations [29, 30].\n    *   **Tree Method/Chain Rule:** Effectively solves complex percentage distribution and mixture problems [31-33].\n    *   **TITA Guessing:** Never leave \"Type In The Integer\" (TITA) questions blank, as they carry no negative marking; use estimation (e.g., approximating square roots) to find plausible answers [34-37].\n    *   **Hit and Trial:** Use \"common sense\" numbers in equations involving integers or variables like $x$ and $y$ to avoid lengthy quadratic solving [38-41].\n*   **Calculator Efficiency:** Use the on-screen calculator specifically for \"bad numbers\" and heavy interest calculations to ensure accuracy [42-45].\n\n### 3) Recommended Resources and Material\nCandidates are encouraged to leverage high-quality free and paid resources:\n\n*   **YouTube Playlists:** \n    *   **Rodha:** Highly recommended for its \"absolute gold\" playlists on Arithmetic, Algebra, and Number Systems [46-48].\n    *   **MBA Pathshala (Udit Sir):** Praised for comprehensive syllabus coverage and clear teaching style [48-50].\n    *   **Mathological:** Noted for providing the most \"latest\" and updated content for Geometry [49, 50].\n    *   **MBA Wallah:** Recommended for foundations, \"one-shot\" revision sessions, and Mixed Bag practice [46, 51, 52].\n*   **Practice Material:** \n    *   **Cracku PDFs:** Topic-wise PDFs (Arithmetic, Number Systems, TSD) with integrated video solutions [53-57].\n    *   **Past Papers:** Oswaal’s \"25 Years' Past Papers\" sorted chapter-wise to identify easy vs. difficult trends [58-60].\n*   **Test Series:** Use **SIMCATs** (IMS) or **DASH CATs** (Cracku) for realistic exam pressure and stamina building [61-63].\n\n### 4) Common Mistakes Students Make\nThe videos highlight several pitfalls that prevent students from reaching high percentiles:\n\n*   **Ignoring the \"Low-Hanging Fruit\":** Students often skip entire modules like Geometry or Number Systems, missing out on the 1-2 \"Level A\" (easy) questions those sections always provide [64-68].\n*   **Poor Time Management:** Spending more than 5 minutes on a single question; the goal is to solve **10-12 questions correctly** rather than attempting all 22 poorly [7, 69, 70].\n*   **Falling for \"Noise\":** Getting distracted by unnecessary data in a word problem rather than identifying the core mathematical requirement [71, 72].\n*   **Lack of Mental Math:** Relying too heavily on a calculator for simple multiplications or not knowing tables up to 30, which slows down the overall pace [73-75].\n*   **Focusing on Speed Over Accuracy Early On:** Rushing to solve fast in the first few months instead of focusing on conceptual clarity, leading to persistent \"silly mistakes\" [76-78].\n\n### 5) Month-by-Month Study Plan Insights\nA structured full-year plan is suggested to ensure syllabus completion by August [79-82]:\n\n*   **January:** **Basic Building.** Memorize tables (1-30), squares (1-30), cubes (1-20), and learn the conceptual basics of Ratios and Percentages [73, 74, 83].\n*   **February – March:** Focus exclusively on **Arithmetic**. Solve 150+ questions per topic including previous year questions (PYQs) [84-87].\n*   **April – June:** Master **Algebra and Number Systems**. Transition from 15 to 20 questions per day as your solving stamina increases [88-90].\n*   **July:** Complete **Geometry and Mensuration** [88, 91, 92].\n*   **August:** Cover **Modern Math** (P&C, Probability, Series) and begin overall revision [80, 82, 93].\n*   **September – November:** **The Mock Phase.** Transition to full-length mocks, analyze every test for 4+ hours, and refine \"Round 1 vs. Round 2\" question selection strategies [81, 93-95]."
+}

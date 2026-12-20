@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1.0">
+<title>CAT Quant Practice - Chalkboard Infographic</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Patrick+Hand&family=Permanent+Marker&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1200px;
+    background: #1a1a2e;
+    font-family: 'Patrick Hand', cursive;
+    color: #e8e8e8;
+  }
+
+  .chalkboard {
+    width: 1200px;
+    min-height: 100px;
+    background:
+      repeating-linear-gradient(0deg, transparent, transparent 38px, rgba(255,255,255,0.015) 38px, rgba(255,255,255,0.015) 40px),
+      radial-gradient(ellipse at 20% 50%, #2d4a3e 0%, transparent 70%),
+      radial-gradient(ellipse at 80% 30%, #2a3d4e 0%, transparent 60%),
+      radial-gradient(ellipse at 50% 80%, #3d2d4a 0%, transparent 50%),
+      linear-gradient(135deg, #1a3329 0%, #1e3a2f 25%, #1a2f3d 50%, #2a1e3a 75%, #1a3329 100%);
+    padding: 40px 50px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .chalkboard::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    opacity: 0.5;
+  }
+
+  /* Wooden frame */
+  .chalkboard::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 14px solid #3d2b1f;
+    border-image: linear-gradient(135deg, #6b4423 0%, #8B6914 20%, #5a3a1a 40%, #7a5a2a 60%, #4a2a10 80%, #6b4423 100%) 1;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  .title-area {
+    text-align: center;
+    margin-bottom: 35px;
+    position: relative;
+  }
+
+  .title-area h1 {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 48px;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5), 0 0 20px rgba(255,215,0,0.15);
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+
+  .title-area .subtitle {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    color: #87ceeb;
+    opacity: 0.9;
+  }
+
+  .chalk-line {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4) 15%, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0.4) 85%, transparent);
+    margin: 20px 0;
+  }
+
+  .chalk-line.gold {
+    background: linear-gradient(90deg, transparent, rgba(255,215,0,0.4) 15%, rgba(255,215,0,0.5) 50%, rgba(255,215,0,0.4) 85%, transparent);
+  }
+
+  /* Two-column layout */
+  .row {
+    display: flex;
+    gap: 35px;
+    margin-bottom: 25px;
+  }
+
+  .col { flex: 1; }
+  .col-wide { flex: 1.3; }
+  .col-narrow { flex: 0.7; }
+
+  .section {
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .section-title {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 26px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .section-title .icon { font-size: 28px; }
+  .section-title.yellow { color: #ffd700; }
+  .section-title.cyan { color: #00e5ff; }
+  .section-title.pink { color: #ff6b9d; }
+  .section-title.green { color: #69f0ae; }
+  .section-title.orange { color: #ffab40; }
+  .section-title.purple { color: #ce93d8; }
+
+  /* Topic bars */
+  .topic-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 12px;
+  }
+
+  .topic-label {
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+    width: 165px;
+    text-align: right;
+    color: #e0e0e0;
+    flex-shrink: 0;
+  }
+
+  .bar-track {
+    flex: 1;
+    height: 26px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 13px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    font-family: 'Caveat', cursive;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a2e;
+    transition: width 0.3s;
+  }
+
+  .bar-fill.arithmetic { background: linear-gradient(90deg, #ff6b6b, #ffa07a); width: 90%; }
+  .bar-fill.algebra { background: linear-gradient(90deg, #4fc3f7, #81d4fa); width: 70%; }
+  .bar-fill.geometry { background: linear-gradient(90deg, #69f0ae, #a5d6a7); width: 40%; }
+  .bar-fill.numbers { background: linear-gradient(90deg, #ffab40, #ffcc80); width: 20%; }
+  .bar-fill.modern { background: linear-gradient(90deg, #ce93d8, #e1bee7); width: 20%; }
+
+  .qs-label {
+    font-family: 'Caveat', cursive;
+    font-size: 18px;
+    color: rgba(255,255,255,0.7);
+    margin-left: 8px;
+    white-space: nowrap;
+  }
+
+  /* Hack cards */
+  .hack-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .hack-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px dashed rgba(255,255,255,0.15);
+    border-radius: 10px;
+    padding: 14px 16px;
+    position: relative;
+  }
+
+  .hack-card .hack-name {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 16px;
+    color: #00e5ff;
+    margin-bottom: 5px;
+  }
+
+  .hack-card .hack-desc {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 16px;
+    color: #ccc;
+    line-height: 1.35;
+  }
+
+  /* Timeline */
+  .timeline {
+    position: relative;
+    padding-left: 30px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, #ffd700, #ff6b9d, #00e5ff, #69f0ae);
+    border-radius: 2px;
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 14px;
+    padding-left: 10px;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -25px;
+    top: 6px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 2px solid;
+    background: #1a1a2e;
+  }
+
+  .timeline-item:nth-child(1)::before { border-color: #ffd700; }
+  .timeline-item:nth-child(2)::before { border-color: #ffa07a; }
+  .timeline-item:nth-child(3)::before { border-color: #4fc3f7; }
+  .timeline-item:nth-child(4)::before { border-color: #69f0ae; }
+  .timeline-item:nth-child(5)::before { border-color: #ce93d8; }
+  .timeline-item:nth-child(6)::before { border-color: #ff6b9d; }
+
+  .timeline-month {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 17px;
+    color: #ffd700;
+  }
+
+  .timeline-item:nth-child(2) .timeline-month { color: #ffa07a; }
+  .timeline-item:nth-child(3) .timeline-month { color: #4fc3f7; }
+  .timeline-item:nth-child(4) .timeline-month { color: #69f0ae; }
+  .timeline-item:nth-child(5) .timeline-month { color: #ce93d8; }
+  .timeline-item:nth-child(6) .timeline-month { color: #ff6b9d; }
+
+  .timeline-desc {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 17px;
+    color: #ccc;
+    line-height: 1.3;
+  }
+
+  /* Mistake list */
+  .mistake-list {
+    list-style: none;
+  }
+
+  .mistake-list li {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 17px;
+    color: #e0e0e0;
+    padding: 7px 0 7px 28px;
+    position: relative;
+    line-height: 1.35;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+  }
+
+  .mistake-list li::before {
+    content: '✗';
+    position: absolute;
+    left: 2px;
+    color: #ff6b6b;
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  /* Resource pills */
+  .resource-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .pill {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-family: 'Caveat', cursive;
+    font-size: 19px;
+    color: #e0e0e0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .pill .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  .pill .dot.red { background: #ff6b6b; }
+  .pill .dot.blue { background: #4fc3f7; }
+  .pill .dot.green { background: #69f0ae; }
+  .pill .dot.gold { background: #ffd700; }
+  .pill .dot.pink { background: #ff6b9d; }
+  .pill .dot.purple { background: #ce93d8; }
+
+  /* Target score box */
+  .target-box {
+    background: rgba(255,215,0,0.08);
+    border: 2px dashed rgba(255,215,0,0.3);
+    border-radius: 14px;
+    padding: 18px 22px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .target-box .big-num {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 52px;
+    color: #ffd700;
+    line-height: 1;
+  }
+
+  .target-box .big-label {
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+    color: #87ceeb;
+  }
+
+  .target-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 8px;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 17px;
+    color: rgba(255,255,255,0.35);
+    margin-top: 25px;
+  }
+
+  /* Chalk dust effect on some text */
+  .chalk {
+    text-shadow: 0 0 3px rgba(255,255,255,0.15);
+  }
+</style>
+</head>
+<body>
+<div class="chalkboard">
+
+  <!-- TITLE -->
+  <div class="title-area">
+    <h1>CAT 2026 Quant Mastery Roadmap</h1>
+    <div class="subtitle">Insights from 25 Top YouTube Educators &mdash; Your Chalkboard Cheat Sheet</div>
+  </div>
+
+  <div class="chalk-line gold"></div>
+
+  <!-- ROW 1: Topic Weightage + Key Hacks -->
+  <div class="row">
+    <div class="col-wide">
+      <div class="section">
+        <div class="section-title yellow"><span class="icon">&#9998;</span> Topic Weightage (22 Questions)</div>
+
+        <div class="topic-bar">
+          <div class="topic-label">Arithmetic</div>
+          <div class="bar-track"><div class="bar-fill arithmetic">8-9 Qs</div></div>
+          <div class="qs-label">~40%</div>
+        </div>
+        <div class="topic-bar">
+          <div class="topic-label">Algebra</div>
+          <div class="bar-track"><div class="bar-fill algebra">6-7 Qs</div></div>
+          <div class="qs-label">~30%</div>
+        </div>
+        <div class="topic-bar">
+          <div class="topic-label">Geometry</div>
+          <div class="bar-track"><div class="bar-fill geometry">3-4 Qs</div></div>
+          <div class="qs-label">~17%</div>
+        </div>
+        <div class="topic-bar">
+          <div class="topic-label">Number System</div>
+          <div class="bar-track"><div class="bar-fill numbers">1-2</div></div>
+          <div class="qs-label">~7%</div>
+        </div>
+        <div class="topic-bar">
+          <div class="topic-label">Modern Math</div>
+          <div class="bar-track"><div class="bar-fill modern">1-2</div></div>
+          <div class="qs-label">~7%</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="section">
+        <div class="section-title cyan"><span class="icon">&#9889;</span> Proven Quant Hacks</div>
+        <div class="hack-grid">
+          <div class="hack-card">
+            <div class="hack-name">Scaling Factor (k)</div>
+            <div class="hack-desc">Simplify compound interest with growth multipliers</div>
+          </div>
+          <div class="hack-card">
+            <div class="hack-name">Tree Method</div>
+            <div class="hack-desc">Crack mixture & percentage distribution problems fast</div>
+          </div>
+          <div class="hack-card">
+            <div class="hack-name">Never Skip TITA</div>
+            <div class="hack-desc">No negative marking &mdash; estimate & attempt every one</div>
+          </div>
+          <div class="hack-card">
+            <div class="hack-name">Hit & Trial</div>
+            <div class="hack-desc">Plug in common-sense integers instead of solving quadratics</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chalk-line"></div>
+
+  <!-- ROW 2: Timeline + Mistakes + Resources -->
+  <div class="row">
+    <div class="col">
+      <div class="section">
+        <div class="section-title green"><span class="icon">&#128197;</span> Month-by-Month Plan</div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-month">Jan</span>
+            <div class="timeline-desc">Tables (1-30), squares, cubes. Master Ratios & Percentages basics.</div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-month">Feb &ndash; Mar</span>
+            <div class="timeline-desc">Full Arithmetic deep-dive. 150+ questions per topic + PYQs.</div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-month">Apr &ndash; Jun</span>
+            <div class="timeline-desc">Algebra & Number Systems. Scale to 20 questions/day.</div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-month">Jul</span>
+            <div class="timeline-desc">Geometry & Mensuration. Triangles, circles, coordinate geometry.</div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-month">Aug</span>
+            <div class="timeline-desc">Modern Math (P&C, Probability). Begin full revision cycle.</div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-month">Sep &ndash; Nov</span>
+            <div class="timeline-desc">Mock phase! Full-length tests + 4-hour deep analysis per mock.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="section">
+        <div class="section-title pink"><span class="icon">&#9888;</span> Top Mistakes to Avoid</div>
+        <ul class="mistake-list">
+          <li>Skipping "easy" questions in weak topics like Geometry & Numbers</li>
+          <li>Spending 5+ minutes stuck on a single question</li>
+          <li>Getting distracted by unnecessary data in word problems</li>
+          <li>Not knowing tables up to 30 &mdash; kills your speed</li>
+          <li>Chasing speed over accuracy in early months</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-title purple"><span class="icon">&#128218;</span> Best Free Resources</div>
+        <div class="resource-grid">
+          <div class="pill"><span class="dot red"></span>Rodha (Arithmetic, Algebra)</div>
+          <div class="pill"><span class="dot blue"></span>MBA Pathshala (Full Syllabus)</div>
+          <div class="pill"><span class="dot green"></span>Mathological (Geometry)</div>
+          <div class="pill"><span class="dot gold"></span>Cracku PDFs (Topic-wise)</div>
+          <div class="pill"><span class="dot pink"></span>MBA Wallah (One-shots)</div>
+          <div class="pill"><span class="dot purple"></span>Oswaal 25-yr PYQs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chalk-line gold"></div>
+
+  <!-- TARGET -->
+  <div class="target-box">
+    <div class="big-label">Your Target on Exam Day</div>
+    <div class="target-row">
+      <div>
+        <div class="big-num">10-12</div>
+        <div class="big-label">Correct Answers (out of 22)</div>
+      </div>
+      <div>
+        <div class="big-num">95+</div>
+        <div class="big-label">Percentile in Quant</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">Generated from analysis of 25 trending YouTube videos on CAT Quant Practice &bull; Research Pipeline by Claude Code</div>
+
+</div>
+</body>
+</html>
